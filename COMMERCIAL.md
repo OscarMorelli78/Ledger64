@@ -19,3 +19,11 @@ Use [Contact](CONTACT.md). First discuss the desired outcome, deployment environ
 ## Español
 
 El código MIT seguirá siendo gratuito. Las tarifas orientativas son hipótesis no vinculantes. Ofrecemos consultas sobre instalación, mantenimiento, integraciones, personalización y formación; cualquier contratación requiere presupuesto y acuerdo. El SaaS alojado es una propuesta futura, no un servicio activo. No aportes documentación privada en GitHub.
+
+## Starter offer — guided evaluation / Evaluación guiada
+
+**Indicative price: €49 excluding applicable taxes**, subject to written scope and acceptance. A 45-minute remote walkthrough of the browser demo with synthetic purchasing data, followed by a short written assessment of whether Ledger64 fits the prospect's workflow. No installation, production data, accounting advice, guaranteed savings or integration included.
+
+Try the [free browser demo](https://oscarmorelli78.github.io/Ledger64/demo/) first. To enquire, use the [commercial contact process](CONTACT.md); request a private channel without disclosing confidential data. No payment is requested before scope and terms are agreed.
+
+**Español:** sesión remota de 45 minutos con datos sintéticos y breve evaluación de encaje por escrito. Precio orientativo: 49 € más impuestos aplicables, sujeto a acuerdo. No incluye instalación, integración, datos reales ni asesoramiento contable.
